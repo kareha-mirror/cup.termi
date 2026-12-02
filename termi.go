@@ -44,8 +44,8 @@ const (
 	SetInvert   = "\x1b[7m"
 	ResetInvert = "\x1b[27m"
 
-	SaveCursor = "\x1b[s"
-	LoadCursor = "\x1b[u"
+	SaveCursor = "\x1b7"
+	LoadCursor = "\x1b8"
 
 	ScrollReset = "\x1b[r"
 
